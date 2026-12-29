@@ -1205,6 +1205,7 @@
 
   <div id="catalog-view" class="view-container">
     <div class="page-container">
+      <p class="iva-note">Todos los precios incluyen IVA</p>
       <div class="search-container">
         <div class="title-wrapper">
           <h1 class="page-title">Nuestros productos</h1>
@@ -1458,8 +1459,12 @@
   </footer>
 </div>
 
+<style>
+#catalog-app .iva-note { margin:0 0 16px; padding:8px 14px; border-radius:10px; background:#fff; border:1px solid #AF336F; color:#AF336F; font-size:14px; line-height:20px; font-weight:700; text-align:center; }
+#catalog-app .product-price::after { content:'IVA incluido'; display:block; font-size:12px; line-height:16px; font-weight:400; color:rgba(31,41,55,.7); }
+</style>
 <script>addEventListener('click', function(e){ if (e.target instanceof Element && e.target.closest('a[href="#"]')) e.preventDefault(); }, true);</script>
-<script src="data.js?v=1796996305"></script>
+<script src="data.js?v=1798561865"></script>
 <script>
 (function(){
   var DATA = window.CATALOG_DATA;
